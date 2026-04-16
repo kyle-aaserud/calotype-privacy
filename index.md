@@ -27,7 +27,7 @@ Required to capture photos. When you grant camera access, Calotype reads live fr
 
 ### Photo Library (read and write)
 
-Required to save the photos you capture, to show your most recent capture on the camera screen as a thumbnail, and to present the in-app gallery and editor. Calotype reads and writes only the local Photos library on your device. It does not upload, sync, or share the contents of your library.
+Required to save the photos you capture, to show your most recent capture on the camera screen as a thumbnail, and to present the in-app gallery. Calotype reads and writes only the local Photos library on your device. It does not upload, sync, or share the contents of your library.
 
 ## What Calotype does not do
 
@@ -45,10 +45,9 @@ Required to save the photos you capture, to show your most recent capture on the
 A few small pieces of state live in Calotype's sandboxed app container on your device:
 
 - **Your photos** are saved to the iOS Photos library. They are yours. Open, move, back up, or delete them using the Photos app like any other photo.
-- **Your edits and develop presets** are saved as small JSON files inside Calotype's app container so your adjustments persist when you reopen a capture.
 - **Your app preferences** (things like UI toggles, accent color, and whether you have dismissed the first-launch introduction) are stored in iOS `UserDefaults`, which lives only on your device.
 
-If you delete Calotype, the edits, presets, and preferences are removed with it. Your captured photos remain in the Photos library until you remove them there.
+If you delete Calotype, these preferences are removed with it. Your captured photos remain in the Photos library until you remove them there.
 
 ## Children's privacy
 

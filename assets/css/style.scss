@@ -1,0 +1,22 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+$brand-orange: #CC5C19;
+
+a {
+  color: $brand-orange;
+}
+
+a:hover {
+  color: darken($brand-orange, 10%);
+}
+
+#header a {
+  color: $brand-orange;
+}
+
+h1, h2, h3 {
+  color: $brand-orange;
+}
